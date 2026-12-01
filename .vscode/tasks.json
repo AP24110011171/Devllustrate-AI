@@ -1,0 +1,33 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start DevIllustrate AI",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-Command",
+				"Set-Location 'C:\\Users\\vinay\\Desktop\\Devullistrate AI project\\Devlllustrate-Al\\backend'; if (!(Test-Path .venv)) { C:/Users/vinay/AppData/Local/Programs/Python/Python314/python.exe -m venv .venv }; .\\.venv\\Scripts\\python.exe -m pip install -r requirements.txt; Start-Process -FilePath '.\\.venv\\Scripts\\python.exe' -ArgumentList '-m','uvicorn','app.main:app','--reload','--host','127.0.0.1','--port','8000' -WorkingDirectory 'C:\\Users\\vinay\\Desktop\\Devullistrate AI project\\Devlllustrate-Al\\backend'; Set-Location 'C:\\Users\\vinay\\Desktop\\Devullistrate AI project\\Devlllustrate-Al\\frontend'; npm install; npm run dev -- --host 127.0.0.1"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Start DevIllustrate Servers",
+			"type": "shell",
+			"command": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+			"args": [
+				"-NoProfile",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-Command",
+				"Set-Location 'C:\\Users\\vinay\\Desktop\\Devullistrate AI project\\Devlllustrate-Al\\backend'; if (!(Test-Path .venv)) { C:/Users/vinay/AppData/Local/Programs/Python/Python314/python.exe -m venv .venv }; .\\.venv\\Scripts\\python.exe -m pip install -r requirements.txt; Start-Process -FilePath '.\\.venv\\Scripts\\python.exe' -ArgumentList '-m','uvicorn','app.main:app','--reload','--host','127.0.0.1','--port','8000' -WorkingDirectory 'C:\\Users\\vinay\\Desktop\\Devullistrate AI project\\Devlllustrate-Al\\backend'; Set-Location 'C:\\Users\\vinay\\Desktop\\Devullistrate AI project\\Devlllustrate-Al\\frontend'; npm install; npm run dev -- --host 127.0.0.1"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
